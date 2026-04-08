@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Registrasi Kelas Workshop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Form Registrasi Kelas Workshop</h1>
+        
+        <form id="workshop-form">
+            <!-- Nama Lengkap -->
+            <div class="form-group">
+                <label for="name">Nama Lengkap:</label>
+                <input type="text" id="name" name="name" placeholder="Masukkan Nama Lengkap" required>
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Masukkan Email" required>
+            </div>
+
+            <!-- Nomor Telepon -->
+            <div class="form-group">
+                <label for="phone">No. Telepon:</label>
+                <input type="tel" id="phone" name="phone" placeholder="Masukkan Nomor Telepon" required>
+            </div>
+
+            <!-- Pilih Kelas Workshop -->
+            <div class="form-group">
+                <label for="workshop">Pilih Kelas Workshop:</label>
+                <select id="workshop" name="workshop" required>
+                    <option value="workshop1">private</option>
+                    <option value="workshop2">group</option>
+                </select>
+            </div>
+
+            <!-- Pilih Tanggal -->
+            <div class="form-group">
+                <label for="date">Pilih Tanggal Kelas:</label>
+                <input type="date" id="date" name="date" required>
+            </div>
+
+            <!-- Alamat -->
+            <div class="form-group">
+                <label for="address">Alamat:</label>
+                <textarea id="address" name="address" placeholder="Masukkan Alamat" rows="4" required></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="submit-btn">Daftar Sekarang</button>
+        </form>
+
+        <!-- Ringkasan Pendaftaran -->
+        <div id="registration-summary" class="registration-summary">
+            <h2>Ringkasan Pendaftaran</h2>
+            <ul id="summary-list">
+                <!-- Ringkasan akan muncul di sini setelah submit -->
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
