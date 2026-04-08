@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keranjang</title>
+
+<link rel="stylesheet" href="desain.css">
+
+<style>
+.cart-container {
+    width: 80%;
+    margin: 100px auto;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    background: #fff;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.cart-item h4 {
+    margin: 0;
+}
+
+.total {
+    text-align: right;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.empty {
+    text-align: center;
+    margin-top: 50px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <a href="index.php" class="logo">salangdulu.<span>com</span></a>
+</header>
+
+<div class="cart-container">
+
+    <h2>Keranjang Kamu 🛒</h2>
+
+    <div id="cart-items"></div>
+
+    <div class="total" id="totalHarga"></div>
+
+</div>
+
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+let container = document.getElementById("cart-items");
+let total = 0;
+
+if(cart.length === 0){
+    container.innerHTML = "<p class='empty'>Keranjang kosong 😢</p>";
+}else{
+
+    cart.forEach((item, index) => {
+
+        total += parseInt(item.harga);
+
+        container.innerHTML += `
+        <div class="cart-item">
+            <h4>${item.nama}</h4>
+            <p>Rp ${item.harga}</p>
+        </div>
+        `;
+    });
+
+    document.getElementById("totalHarga").innerText =
+        "Total: Rp " + total;
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>katalog</title>
+    <!--link to css-->
+    <link rel="stylesheet" href="desain.css">
+    <!-- Box Icons -->
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+</head>
+<body>
+     <!--navbar-->
+     <header>
+        <a href="index.php" class="logo">salangdulu.<span>com</span></a>
+        <center>
+            <h1 style="color: #836953;">Katalog</h1>
+        </center>
+
+        <div class="cart-icon" onclick="toggleCart()">
+    🛒
+    <span id="cart-count">0</span>
+</div>
+    </header>
+    <br>
+    <br><br><br>
+    <!---search bar-->
+    <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Cari produk...">
+    </div>
+
+    <div id="mini-cart" class="mini-cart">
+    <h3>Keranjang 🛒</h3>
+    <div id="mini-cart-items"></div>
+    <p id="mini-total"></p>
+    </div>
+
+    <!--content-->
+    <div class="shop-container">
+        <!--box 1 -->
+        <div class="box" 
+            data-keyword="tas bag sling"
+            data-nama="Mini Bag Bostanten"
+            data-harga="22000" >
+            <div class="box-img">
+                <img src="image/tas1.jpg" alt="">
+            </div>
+            <div class="title-price">
+                <h3 class="product-title">Mini Bag Bostanten</h3>
+            </div>
+            <span>Rp. 22.000/hari</span>
+                <div class="product-desc">
+                    <p>Warna : Beige</p>
+                    <p>Kondisi barang : Bersih, no lecet, like new</p>
+                </div>
+            <i class='bx bx-cart add-to-cart' ></i>
+        </div>
+         <!--box 2 -->
+         <div class="box" 
+            data-keyword="tas bag sling"
+            data-nama="Sling Bag Mossdomm"
+            data-harga="22000" >
+            <div class="box-img">
+                <img src="image/tas2.jpg" alt="">
+            </div>
+            <div class="title-price">
+                <h3 class="product-title">Sling Bag Mossdomm</h3>
+            </div>
+            <span>Rp. 22.000/hari</span>
+            <div class="product-desc">
+                    <p>Warna : beige</p>
+                    <p>Kondisi barang : Bersih, No lecet, Like new</p>
+            </div>
+            <i class='bx bx-cart add-to-cart' ></i>
+        </div>
+        <!--box 3 -->
+        <div class="box" 
+            data-keyword="sepatu spansus flatshoes wanita"
+            data-nama="flatshoes maroon"
+            data-harga="35000">
+            <div class="box-img">
+                <img src="image/spt1.jpg" alt="">
+            </div>
+            <div class="title-price">
+                <h3 class="product-title">flatshoes maroon</h3>
+            </div>
+            <span>Rp. 35.000/hari</span>
+            <div class="product-desc">
+                    <p>Warna : Maroon</p>
+                    <p>Kondisi barang : Bersih, no lecet, Like new</p>p
+            </div>
+            <i class='bx bx-cart add-to-cart' ></i>
+        </div>
+        <!--box 4 -->
+        <div class="box" 
+        data-keyword="tenda camping kemping kamp"
+        data-nama="All-in Camping Set"
+        data-harga="200000">
+            <div class="box-img">
+                <img src="image/settenda.jpg" alt="">
+            </div>
+            <div class="title-price">
+                <h3 class="product-title">All-in Camping Set</h3>
+            </div>
+            <span>Rp. 200.000/hari</span>
+            <div class="product-desc">
+                    <p>Nama Produk : Set perlengkapan Glamping (Tenda, Pemanas Ruangan, Meja Lipat, Kursi Lipat, Rak Kayu)</p>
+                    <p>Warna : Earth Tone</p>
+                    <p>Kondisi barang : Lengkap, Aman, Bersih, No lecet, Jarang dipakai</p>
+            </div>
+            <i class='bx bx-cart add-to-cart' ></i>
+        </div>
+        <!--box 5 -->
+        <div class="box" 
+        data-keyword="tenda camping kemping kamp"
+        data-nama="Family Camping Tent"
+        data-harga="100000">
+            <div class="box-img">
+                <img src="image/tenda1.jpg" alt="">
+            </div>
+            <div class="title-price">
+                <h3 class="product-title">Family Camping Tent</h3>
+            </div>
+            <span>Rp. 100.000/hari</span>
+            <div class="product-desc">
+                    <p>Nama Produk : Tenda Camping Large 2 Room 1 Hall (Tenda 2 Kamar 1 Aula)</p>
+                    <p>Warna : Hijau Army</p>
+                    <p>Kondisi barang : Mulus, No lecet, Bersih, jarang dipakai</p>
+            </div>
+            <i class='bx bx-cart add-to-cart' ></i>
+        </div>
+        <!--box 6 -->
+        <div class="box" 
+        data-keyword="tenda camping kemping kamp"
+        data-nama="Tenda Camping"
+        data-harga="80000">
+            <div class="box-img">
+                <img src="image/tenda2.jpg" alt="">
+            </div>
+            <div class="title-price">
+                <h3 class="product-title">Tenda Camping</h3>
+            </div>
+            <span>Rp. 80.000/hari</span>
+            <div class="product-desc">
+                    <p>Warna : Hijau Army</p>
+                    <p>Kondisi barang : Mulus, Bersih, no lecet, jarang dipakai</p>
+            </div>
+            <i class='bx bx-cart add-to-cart' ></i>
+        </div>
+        <!--box 7 -->
+        <div class="box" 
+        data-keyword="tas carrier camping kemping kamp"
+        data-nama="Carrier Hiking"
+        data-harga="52000">
+            <div class="box-img">
+                <img src="image/tas3.jpg" alt="">
+            </div>
+            <div class="title-price">
+                <h3 class="product-title">Carrier Hiking</h3>
+            </div>
+            <span>Rp. 52.000/hari</span>
+            <div class="product-desc">
+                    <p>Nama Produk : Tas Ransel Gregory Jade 38</p>
+                    <P>Warna : Mountain Purple</P>
+                    <p>Kondisi barang : Bersih, Mulus, Jarang dipakai</p>
+            </div>
+            <i class='bx bx-cart add-to-cart' ></i>
+        </div>
+        <!--box 8 -->
+        <div class="box" 
+        data-keyword="sepatu boots hiking camping kemping kamp"
+        data-nama="Hiking Boots"
+        data-harga="55000">
+            <div class="box-img">
+                <img src="image/spt2.jpg" alt="">
+            </div>
+            <div class="title-price">
+                <h3 class="product-title">Hiking Boots
+                </h3>
+            </div>
+            <span>Rp. 55.000/hari</span>
+            <div class="product-desc">
+                    <p>Warna : Beige dan merah muda</p>
+                    <p>Kondisi barang : Bersih, no lecet, jarang dipakai</p>
+            </div>
+            <i class='bx bx-cart add-to-cart' ></i>
+        </div>
+        <!--box 9 -->
+        <div class="box" 
+        data-keyword="kompor portable camping kemping kamp"
+        data-nama="Kompor Portable"
+        data-harga="23000">
+            <div class="box-img">
+                <img src="image/kompor1.jpg" alt="">
+            </div>
+            <div class="title-price">
+                <h3 class="product-title">Kompor Portable</h3>
+            </div>
+            <span>Rp 23.000/hari</span>
+            <div class="product-desc">
+                    <p>Nama Produk : Kompor gas portable 1 tungku + 1 gas</p>
+                    <p>Warna : hitam</p>
+                    <p>Kondisi barang : Bersih, no lecet, aman dan hidup</p>
+            </div>
+            <i class='bx bx-cart add-to-cart' ></i>
+        </div>
+         <!--box 10 -->
+         <div class="box" 
+         data-keyword="Sleeping bag camping kemping kamp"
+         data-nama="Sleeping Bag"
+         data-harga="23000">
+            <div class="box-img">
+                <img src="image/sb1.jpg" alt="">
+            </div>
+            <div class="title-price">
+                <h3 class="product-title">Sleeping Bag</h3>
+            </div>
+            <span>Rp. 23.000/hari</span>
+            <div class="product-desc">
+                    <p>Ukuran: Mini</p>
+                    <p>Warna: Cream</p>
+                    <p>Bahan: Leather</p>
+            </div>
+            <i class='bx bx-cart add-to-cart' ></i>
+        </div>
+        <!--box 11 -->
+        <div class="box" 
+        data-keyword="matras alas tidur camping kemping kamp"
+        data-nama="Matras"
+        data-harga="23000">
+            <div class="box-img">
+                <img src="image/matras1.jpg">
+            </div>
+            <div class="title-price">
+                <h3 class="product-title">Matras</h3>
+            </div>
+            <span>Rp. 23.000/hari</span>
+            <div class="product-desc">
+                    <p>Ukuran: Mini</p>
+                    <p>Warna: Cream</p>
+                    <p>Bahan: Leather</p>
+            </div>
+            <i class='bx bx-cart add-to-cart' ></i>
+        </div>
+        <!--box 12 -->
+        <div class="box" 
+        data-keyword="kursi meja set lipat camping kemping kamp"
+        data-nama="Set Kursi dan Meja"
+        data-harga="50000">
+            <div class="box-img">
+                <img src="image/setkursi.jpg" alt="">
+            </div>
+            <div class="title-price">
+                <h3 class="product-title">Set Kursi dan Meja</h3>
+            </div>
+            <span>Rp. 50.000/hari</span>
+            <div class="product-desc">
+                    <p>Ukuran: Mini</p>
+                    <p>Warna: Cream</p>
+                    <p>Bahan: Leather</p>
+            </div>
+            <i class='bx bx-cart add-to-cart' ></i>
+        </div>
+        <!--box 13 -->
+        <div class="box" 
+        data-keyword="kursi meja set lipat camping kemping kamp"
+        data-nama="Wood Kursi dan meja lipat"
+        data-harga="40000">
+            <div class="box-img">
+                <img src="image/kursimeja.jpg" alt="">
+            </div>
+            <div class="title-price">
+                <h3 class="product-title">Wood Kursi dan meja lipat</h3>
+            </div>
+            <span>Rp. 40.000/hari</span>
+            <div class="product-desc">
+                    <p>Ukuran: Mini</p>
+                    <p>Warna: Cream</p>
+                    <p>Bahan: Leather</p>
+            </div>
+            <i class='bx bx-cart add-to-cart' ></i>
+        </div>
+        <!--box 14 -->
+        <div class="box" 
+        data-keyword="proyektor sorot camping kemping kamp"
+        data-nama="Proyektor Mini"
+        data-harga="45000">
+            <div class="box-img">
+                <img src="image/proyektor.jpg" alt="">
+            </div>
+            <div class="title-price">
+                <h3 class="product-title">Proyektor Mini</h3>
+            </div>
+            <span>Rp. 45.000/hari</span>
+            <div class="product-desc">
+                    <p>Ukuran: Mini</p>
+                    <p>Warna: Cream</p>
+                    <p>Bahan: Leather</p>
+            </div>
+            <i class='bx bx-cart add-to-cart' ></i>
+        </div>
+        <!--box 15 -->
+        <div class="box" 
+        data-keyword="lampu hiasan camping kemping kamp"
+        data-nama="Lampu Gantung"
+        data-harga="21000">
+            <div class="box-img">
+                <img src="image/lamp1.jpg" alt="">
+            </div>
+            <div class="title-price">
+                <h3 class="product-title">Lampu Gantung</h3>
+            </div>
+            <span>Rp. 21.000/hari</span>
+            <div class="product-desc">
+                    <p>Ukuran: Mini</p>
+                    <p>Warna: Cream</p>
+                    <p>Bahan: Leather</p>
+            </div>
+            <i class='bx bx-cart add-to-cart' ></i>
+        </div>
+        <!--box 16 -->
+        <div class="box" 
+        data-keyword="Digicam kamera"
+        data-nama="Intax Digicam"
+        data-harga="50000">
+            <div class="box-img">
+                <img src="image/cam1.jpg" alt="">
+            </div>
+            <div class="title-price">
+                <h3 class="product-title">Intax Digicam</h3>
+            </div>
+            <span>Rp. 50.000/hari</span>
+            <div class="product-desc">
+                    <p>Ukuran: Mini</p>
+                    <p>Warna: Cream</p>
+                    <p>Bahan: Leather</p>
+                    <p>Ukuran: Mini</p>
+                    <p>Warna: Cream</p>
+                    <p>Bahan: Leather</p>
+                    <p>Ukuran: Mini</p>
+                    <p>Warna: Cream</p>
+                    <p>Bahan: Leather</p>
+            </div>
+            <i class='bx bx-cart add-to-cart' ></i>
+        </div>
+    </div>
+    <br>
+    <center>
+    <a href="login - Copy/login.php" class="btn2" >Rent Now</a>
+    </center>
+
+    <!--notif-->
+    <div id="notif" class="notif">Produk masuk ke keranjang 🛒</div>
+
+    <script src="java.js"></script>
+    <script>
+document.addEventListener("DOMContentLoaded", function() {
+
+    const searchInput = document.getElementById("searchInput");
+    const products = document.querySelectorAll(".box");
+
+    searchInput.addEventListener("keyup", function() {
+        let keyword = searchInput.value.toLowerCase().trim();
+
+        products.forEach(function(product) {
+            let title = product.querySelector(".product-title").textContent.toLowerCase();
+            let keywordData = product.getAttribute("data-keyword") || "";
+            keywordData = keywordData.toLowerCase();
+
+            if (keywordData.includes(keyword) || title.includes(keyword)) {
+                product.style.display = ""; // ✅ BALIKIN KE DEFAULT GRID
+            } else {
+                product.style.display = "none";
+            }
+        });
+    });
+
+});
+const cartButtons = document.querySelectorAll(".add-to-cart");
+
+cartButtons.forEach(button => {
+    button.addEventListener("click", function() {
+
+        const product = this.parentElement;
+
+        const nama = product.getAttribute("data-nama");
+        const harga = product.getAttribute("data-harga");
+
+        let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+        cart.push({
+            nama: nama,
+            harga: harga
+        });
+
+        localStorage.setItem("cart", JSON.stringify(cart));
+
+        let notif = document.getElementById("notif");
+
+        notif.textContent = nama + " masuk ke keranjang 🛒";
+        notif.classList.add("show");
+
+        setTimeout(() => {
+        notif.classList.remove("show");
+        }, 2000);
+        });
+});
+
+
+function loadMiniCart(){
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    let container = document.getElementById("mini-cart-items");
+    let total = 0;
+
+    container.innerHTML = "";
+
+    cart.forEach((item, index) => {
+
+        let subtotal = item.harga * item.qty * item.durasi;
+        total += subtotal;
+
+        container.innerHTML += `
+        <div class="cart-item">
+            <b>${item.nama}</b>
+
+            <div class="cart-control">
+                <button onclick="kurangQty(${index})">-</button>
+                <span>${item.qty}</span>
+                <button onclick="tambahQty(${index})">+</button>
+            </div>
+
+            <div class="cart-control">
+                <label>Hari:</label>
+                <input type="number" value="${item.durasi}" min="1"
+                onchange="ubahDurasi(${index}, this.value)">
+            </div>
+
+            <p>Rp ${subtotal}</p>
+
+            <button onclick="hapusItem(${index})">Hapus</button>
+        </div>
+        `;
+    });
+
+    document.getElementById("mini-total").innerText = "Total: Rp " + total;
+}
+
+function tambahQty(index){
+    let cart = JSON.parse(localStorage.getItem("cart"));
+    cart[index].qty++;
+    localStorage.setItem("cart", JSON.stringify(cart));
+    loadMiniCart();
+}
+
+function kurangQty(index){
+    let cart = JSON.parse(localStorage.getItem("cart"));
+    if(cart[index].qty > 1){
+        cart[index].qty--;
+    }
+    localStorage.setItem("cart", JSON.stringify(cart));
+    loadMiniCart();
+}
+
+function ubahDurasi(index, value){
+    let cart = JSON.parse(localStorage.getItem("cart"));
+    cart[index].durasi = parseInt(value);
+    localStorage.setItem("cart", JSON.stringify(cart));
+    loadMiniCart();
+}
+
+function hapusItem(index){
+    let cart = JSON.parse(localStorage.getItem("cart"));
+    cart.splice(index, 1);
+    localStorage.setItem("cart", JSON.stringify(cart));
+    loadMiniCart();
+}
+
+const product = this.closest(".box");
+
+let nama = product.getAttribute("data-nama");
+let harga = parseInt(product.getAttribute("data-harga"));
+
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+cart.push({
+    nama: nama,
+    harga: harga,
+    qty: 1,
+    durasi: 1
+});
+
+localStorage.setItem("cart", JSON.stringify(cart));
+loadMiniCart();
+</script>
+
+</body>
+</html>
